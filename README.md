@@ -26,11 +26,19 @@ projelerimi bu doğrultuda geliştiriyorum.
 - **[Selenium + Cucumber UI Testleri](https://github.com/Mecitt44/bil002-selenium-cucumber)** (Java / Selenium 4 / Cucumber / Page Object Model)
   SauceDemo e-ticaret sitesinin giriş, sepet ve ödeme akışları için uçtan uca UI otomasyonu. Page Object Model, yalnızca açık beklemeler (WebDriverWait), Scenario Outline ile veri güdümlü senaryolar ve headless Chrome ile GitHub Actions CI.
 
-### 🔄 Devam Eden / Planlanan
-- **Açıklı ve güvenli uygulama karşılaştırması:** DVWA'daki SQL injection ve XSS açıklarını kendi uygulamamın savunmalarıyla yan yana incelemek
-- **SOC laboratuvarı (Wazuh):** SSH kaba kuvvet ve port taraması tespiti, özel kural ve otomatik yanıt
-- **Web Uygulama Güvenlik Duvarı (ModSecurity + OWASP CRS):** Kurulum, kural ayarı ve yanlış pozitif analizi
-- **Veritabanı performansı ve güvenliği:** İndeksleme ve `EXPLAIN` ile sorgu analizi, MySQL sıkılaştırma, denetim günlüğü ve yedekleme
+### 🔄 Devam Eden
+- **Katmanlı Savunma ve Tespit Laboratuvarı** (Wazuh / ModSecurity / MySQL / Python)
+  Kendi web uygulamama yönelik saldırı senaryolarını MITRE ATT&CK'e eşleyip Wazuh SIEM ile tespit, otomatik IP engelleme, ModSecurity WAF ile engelleme ve MySQL denetimi; her senaryo için tespit süresi ve engelleme oranı ölçülerek raporlanıyor.
+
+### 🗺️ Planlanan
+- **Active Directory Saldırı ve Savunma (Purple Team)** (Windows Server / BloodHound / Sysmon / Wazuh)
+  Windows domain ağında saldırı zinciri, her adımın tespiti, sıkılaştırma ve yeniden test; sızma testi raporu.
+- **Veri Tabanı Güvenliği, KVKK ve Felaket Kurtarma** (PostgreSQL / pgAudit / pgBackRest / Grafana)
+  Rol ve satır düzeyi yetkilendirme, kişisel veri şifreleme ve maskeleme, denetim kaydı, replikasyon ve ölçülen kurtarma süreleriyle felaket tatbikatları.
+- **DevSecOps Hattı ve Bulut Dağıtımı** (Docker / GitHub Actions / Terraform)
+  Topluluk eğitim platformu için her commit'te çalışan otomatik güvenlik taramaları ve Terraform ile bulut dağıtımı.
+- **Ağ Segmentasyonu ve Saldırı Tespit Sistemi** (pfSense / Suricata / Zeek)
+  Bölümlere ayrılmış lab ağı, özel IDS/IPS kuralları, gerçek trafik kayıtları üzerinde olay analizi ve tehdit avcılığı sorguları.
 
 ## 📄 Özgeçmiş (CV)
 - [Özgeçmişimi İndirmek İçin Tıklayın](cv-ornegi.pdf)
